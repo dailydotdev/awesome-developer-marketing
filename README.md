@@ -128,6 +128,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Product Hunt](https://www.producthunt.com) - Product launch and discovery platform popular for developer tools and SaaS.
 - [Indie Hackers](https://www.indiehackers.com) - Community for developers building and growing independent software products.
 - [Lobsters](https://lobste.rs) - Invite-only link aggregation site focused on computing and programming topics.
+- [RadarMakers](https://radarmakers.com) - Free launch directory where developers and indie makers list their products and collect ratings and comments.
 
 ## Community Management Tools
 
