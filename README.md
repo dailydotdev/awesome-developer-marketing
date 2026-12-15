@@ -225,6 +225,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Bluesky](https://bsky.app) - Decentralized social network with growing adoption among developers and open source maintainers.
 - [Typefully](https://typefully.com) - Writing and scheduling tool for crafting Twitter/X threads and LinkedIn posts.
 - [Buffer](https://buffer.com) - Social media scheduling and analytics platform for managing multi-channel posting.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform and OpenAPI 3.1 REST API for developer and SaaS teams, with free real-time brand Reddit diagnostics, subreddit rule pre-checks, scheduled posting, logged-out visibility checks, and 48h-30d retention guarantees.
 
 ## Video and Streaming Tools
 
