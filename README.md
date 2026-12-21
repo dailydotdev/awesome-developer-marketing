@@ -214,6 +214,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Evans Data Developer Survey](http://evansdata.com) - Developer population research covering global workforce trends and technology adoption.
 - [DORA State of DevOps Report](https://dora.dev) - Google's annual research on DevOps practices, team performance, and software delivery metrics.
 - [RedMonk Programming Language Rankings](https://redmonk.com/sogrady/category/programming-languages/) - Quarterly language popularity rankings based on GitHub and Stack Overflow activity.
+- [Software Engineering Creators for Developers](https://b2binfluencer.marketing/lists/software-engineering-creators-for-engineers/) - Ranks creators covering software engineering by reported audience size and recent activity, with profiles showing past sponsors.
 
 ## Social Media for Developers
 
