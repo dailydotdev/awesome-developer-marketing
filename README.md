@@ -196,6 +196,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Plausible](https://plausible.io) - Privacy-friendly web analytics that works without cookies or personal data collection.
 - [Fathom](https://usefathom.com) - Simple, privacy-focused website analytics with GDPR compliance built in.
 - [Koala](https://getkoala.com) - Visitor identification and intent signal platform built for B2B software companies.
+- [Wildcard](https://trywildcard.ai) - Identifies the humans and the buyers behind AI agents visiting a B2B website, including developer docs and marketing pages, and shows which pages they view.
 - [HockeyStack](https://www.hockeystack.com) - B2B marketing attribution platform connecting website activity to pipeline and revenue.
 - [Heap](https://www.heap.io) - Auto-capture analytics that records all user interactions without manual event instrumentation.
 - [Clearbit](https://clearbit.com) - Data enrichment platform for identifying companies visiting your documentation and marketing pages.
