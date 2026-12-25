@@ -140,6 +140,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Luma](https://lu.ma) - Event hosting platform for community meetups and virtual gatherings.
 - [Slack](https://slack.com) - Messaging platform used to host many developer community workspaces.
 - [Bettermode](https://www.bettermode.com) - Community platform with customizable spaces, gamification, and integrations.
+- [Cotton for Community Marketing](https://www.heycotton.app/for/community-marketing) - Chrome extension that collects the questions people ask in groups and forums with answers drafted in your voice, and sorts what members keep saying into themes; you press Post.
 
 ## Developer Relations Tools
 
