@@ -274,6 +274,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [DeveloperMedia](https://developermedia.com) - Media company focused on reaching developer decision-makers through advertising and audience research.
 - [Meridian DevRel](https://meridiandevrel.com) - Fractional DevRel leadership and content creation with tiered monthly packages.
 - [Edify Content](https://edifycontent.com) - Technical content agency with a credit-based pricing model focused on landing pages and lead generation.
+- [Studio1](https://www.studio1hq.com) - DevRel and developer marketing partner for devtool, AI and open-source companies, covering engineer-written tutorials, documentation and DX audits, product launches, GitHub growth and AEO.
 
 ## Case Studies
 
