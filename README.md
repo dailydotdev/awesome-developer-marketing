@@ -225,6 +225,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Bluesky](https://bsky.app) - Decentralized social network with growing adoption among developers and open source maintainers.
 - [Typefully](https://typefully.com) - Writing and scheduling tool for crafting Twitter/X threads and LinkedIn posts.
 - [Buffer](https://buffer.com) - Social media scheduling and analytics platform for managing multi-channel posting.
+- [Zumpo Release Announcer](https://github.com/Zumpo/release-announcer-action) - A GitHub Action that announces published releases on connected social channels.
 
 ## Video and Streaming Tools
 
