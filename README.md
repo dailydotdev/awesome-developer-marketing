@@ -273,6 +273,7 @@ The usual marketing tactics don't work on developers. They decide what to use by
 - [Open Strategy Partners](https://openstrategypartners.com) - B2B technology marketing agency specializing in messaging, content strategy, and thought leadership.
 - [DeveloperMedia](https://developermedia.com) - Media company focused on reaching developer decision-makers through advertising and audience research.
 - [Meridian DevRel](https://meridiandevrel.com) - Fractional DevRel leadership and content creation with tiered monthly packages.
+- [Mantitup](https://mantitup.tech/en/services/developer-relations) - Helps API teams onboard developers through hands-on workshops, sample projects and technical guides.
 - [Edify Content](https://edifycontent.com) - Technical content agency with a credit-based pricing model focused on landing pages and lead generation.
 
 ## Case Studies
